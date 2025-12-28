@@ -1,0 +1,10 @@
+{
+  "name": "dev-journal",
+  "version": "1.0.0",
+  "description": "A tiny daily developer journal.",
+  "main": "src/journal.js",
+  "scripts": {
+    "start": "node src/journal.js"
+  },
+  "private": true
+}
